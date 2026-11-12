@@ -1,0 +1,29 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "專長／碳盤查與永續實務",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "A sunlit Taiwanese manufacturing workshop with an energy meter, organized blank paper records and small healthy plants on a wooden workbench; wide composition with clear negative space and no people. Warm documentary editorial photography, natural golden daylight, warm ivory and deep forest palette, realistic materials, quiet optimism, no artificial glow. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "description": "以工廠能源與紀錄場景，表達碳盤查實務。"
+  },
+  {
+    "id": "IMG-002",
+    "section": "專長／國際教育與語言政策",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "An empty sunlit university seminar room with a round table, blank notebooks and windows overlooking subtropical trees; open composition suggesting international dialogue without maps or symbols. Warm documentary editorial photography, natural golden daylight, warm ivory and deep forest palette, realistic materials, quiet optimism, no artificial glow. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "description": "用開放的教室場景表達國際教育。"
+  },
+  {
+    "id": "IMG-003",
+    "section": "專長／AI 與公共治理觀察",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt": "A quiet university research desk with an unmarked laptop showing a blank screen, a wooden chair and paper notebooks, with sunlight across natural textures; no people or interfaces. Warm documentary editorial photography, natural golden daylight, warm ivory and deep forest palette, realistic materials, quiet optimism, no artificial glow. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "description": "以研究桌與工具表達科技的人文思考。"
+  }
+]
